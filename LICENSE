@@ -1,21 +1,42 @@
-MIT License
+Lite Paste Personal Use License 1.0
+Copyright (c) 2026 RichieChoo. All rights reserved.
 
-Copyright (c) 2026 RichieChoo
+You may view and download the source code, compile it without modification,
+and install and use the unmodified application, free of charge, solely for
+your own personal, non-commercial purposes. You may keep private copies
+necessary for these purposes. Retain all copyright and license notices.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Without prior written permission from the copyright holder, you may not
+modify, adapt, translate, create derivative works of, commercially use,
+sublicense, redistribute, publish, mirror, sell or otherwise provide the
+software, its source code, binaries or accompanying materials to others,
+in whole or in part. You may share links to the official repository or
+release page.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+These terms do not limit rights granted by applicable law or the rights
+to view and fork a public repository under the GitHub Terms of Service.
+Third-party materials remain subject to their respective owners' rights.
+No other rights are granted. This is a source-available license, not an
+open-source license.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+The software is provided "as is", without warranty of any kind. To the
+extent permitted by applicable law, the copyright holder is not liable
+for claims or damages arising from use of the software.
+
+Lite Paste 个人使用许可 1.0
+
+版权所有 © 2026 RichieChoo。保留所有权利。
+
+允许个人免费查看、下载源码，原样编译，并安装和使用未经修改的应用，
+仅限本人非商业用途。可以保留上述用途所必需的私人副本，并须保留版权和许可声明。
+
+未经权利人事先书面许可，不得修改、改编、翻译、制作衍生作品、商用、
+再许可、再分发、发布、镜像、销售或以其他方式向他人提供本软件的全部
+或部分源码、二进制文件及随附材料。欢迎分享官方仓库或发布页链接。
+
+本许可不限制适用法律赋予的权利，也不限制 GitHub 服务条款允许的公开仓库
+查看和 Fork。第三方材料的权利归原权利人所有。未明确授予的权利均予保留。
+本项目公开源码，采用受限许可，不属于开放源代码许可。
+
+本软件按现状提供，不附带任何保证。在适用法律允许的范围内，权利人不对
+因使用本软件而产生的索赔或损害承担责任。

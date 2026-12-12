@@ -1,0 +1,16 @@
+{
+  "aiVisualRequirement": true,
+  "catalog": "App/Assets.xcassets/AppIcon.appiconset",
+  "generator": "built-in image_gen; native Swift/ImageIO asset packaging",
+  "id": "r1",
+  "initialPrompt": "Use case: logo-brand. Asset type: a final premium app icon, square 1024x1024, edge-to-edge opaque background, no rounded outer app container or surrounding mockup. A distinctive original brand mark with confident generous shapes, tactile matte ceramic/paper relief and restrained shallow shadows, immaculate art direction, clear silhouette readable at 32px, main subject 65-72% of square, generous balanced safe margins. No text, letters, numbers, watermarks, photographic scene or excessive tiny details. One icon only. Design for a macOS CLIPBOARD HISTORY app: two beautifully offset ivory paper cards, the rear card slightly rotated and in pale cornflower, the front straight card with a broad sculpted cobalt paperclip folded around its top edge and two short recessed horizontal lines. Both cards visibly distinct to communicate copying and reusing. Background saturated ultramarine/cobalt with subtle blue tonal lighting. Compact elegant paper stationery object, not a medical clipboard, no checklist ticks, no gradients in rainbow colors.",
+  "meaning": "浅蓝背景、叠放纸卡与嵌入纸面的星芒及连接节点；移除回形针。",
+  "name": "Lite Paste",
+  "prompt": "Use case: logo-brand. Edit this exact existing r1 production app icon, not a new concept. Make only two requested visual changes: (1) lighten and desaturate the strong royal-blue background to a calm light powder/sky blue, approximately #B8D5F1 with only very gentle tonal variation, and soften the saturated blue of the AI spark/paths to harmonious medium cornflower blue; (2) completely REMOVE the large blue paperclip, including both its top loop and the long U-shaped part over the front card, and remove its cast shadow. Naturally reconstruct the underlying ivory paper and light background where the clip was. Preserve the existing three overlapping rounded paper cards, their exact positions, angles, relative sizes, the warm ivory front card, the two recessed horizontal content lines, and the integrated four-point AI spark with its two short curved paths and mint node dots. Keep the existing tactile matte paper/ceramic relief style and clean edges, but keep shadows soft. Preserve the square full-bleed opaque composition. No clip, clamp, binder, metal hardware, replacement object, new symbol, text, extra decorations, dark or vivid-blue background. Do not redesign the card layout or substitute the recently generated two-card concept.",
+  "root": "r1",
+  "source": "source.png",
+  "approved": "2026-11-04 用户确认使用浅蓝无夹子版本",
+  "sourceSHA256": "b581cee5dc9a449ea780c80ab29eac4aacb2c54dfb1235c42c57416a347bcb64",
+  "menuIcon": "18pt native template vector: stacked cards and embedded spark, no clip; scripts/generate-icons.swift",
+  "restored": "2026-11-29 用户否定 LP 新图标并要求还回去，恢复 2026-11-04 原叠纸卡母版。"
+}

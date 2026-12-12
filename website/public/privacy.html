@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>隐私说明 — Lite Paste</title><link rel="icon" type="image/png" sizes="256x256" href="/r1/assets/r1-favicon.png?v=20261104"><link rel="shortcut icon" href="/r1/assets/r1-favicon.ico?v=20261104"><link rel="apple-touch-icon" href="/r1/assets/icon.png?v=20261104"><link rel="stylesheet" href="style.css?v=20261129-brand"></head><body><header class="nav wrap"><a class="brand" href="./"><img src="assets/icon.png?v=20261104" width="36" height="36" alt=""><b>Lite Paste</b><span>轻快粘贴</span></a><a href="./">返回首页 ↗</a></header><main class="policy wrap">
+<p class="eyebrow">PRIVACY</p><h1>隐私说明</h1><p class="updated">更新日期：2026 年 12 月 12 日</p>
+<h2>采集何时开始和停止</h2>
+<p>Lite Paste 启动后自动记录此后新复制的受支持文本、链接、图片和文件引用，退出应用即停止，不回补启动前的内容。应用没有单独的采集或暂停开关；复制敏感内容前，可从菜单栏退出 Lite Paste。系统拒绝剪贴板读取时停止采集；允许后重新打开面板重试，不自动更改系统授权。</p>
+<h2>历史只保存在本机</h2>
+<p>Lite Paste 无需账号，不提供云端同步，也不会将剪贴板历史上传到开发者服务器。历史以本地 JSON 保存，商店版保存在本应用的沙盒目录；应用内未对历史加密。历史文件使用本机文件访问权限保护，这不等于加密。</p>
+<p>带隐私、临时或密码标记的内容会在采集前跳过；没有标记的密码、令牌和其他敏感内容仍可能被保存。0.75 秒轮询也可能遗漏快速覆盖的剪贴板内容，不能保证记录每一次复制。</p>
+<h2>容量、保留时长与删除</h2>
+<p>卡片数量、历史总容量和图片历史总量不设上限，默认不限保留时长。单条文本最多 64 KiB，另保存最多 64 KiB 的 RTF/HTML 格式；单张图片最多 10 MiB。历史越大，磁盘占用和读写耗时也会增加。图片不做 OCR 或文字搜索。</p>
+<p>可在「设置与权限」中选择保留时长，按最近复制或取用时间清理过期历史；收藏卡片不参与自动清理。调整时长如会立即删除旧记录，会先要求确认。也可单独删除卡片或确认清空历史；清理不会清除系统剪贴板，也不会删除文件卡片引用的源文件。已经删除的历史不会因改回不限保留而恢复。</p>
+<h2>文件引用与来源信息</h2>
+<p>每张文件卡片最多保存 32 个源文件引用，不将文件或文件夹内容复制到历史数据库。商店版为获准访问的文件保存只读安全作用域书签；原文件移动、删除或授权失效时可能无法取用，需要从卡片菜单重新选择。卡片还会保存采集时前台来源应用的名称和 Bundle ID，用于本地显示和筛选；旧卡片可能没有来源信息。</p>
+<h2>网页标题与网络访问</h2>
+<p>商店版只有在你主动选择「获取网页标题」后，才访问对应 HTTPS 地址；直接分发版还会自动为未命名的 HTTP/HTTPS 链接获取标题。请求包含原链接及查询参数，直接发送到对应网址，目标网站会收到 URL、IP 地址等网络信息；HTTP 请求不具备 HTTPS 的传输加密保护。含凭证或敏感查询参数的链接请勿用于获取标题。</p>
+<p>请求不借用浏览器 Cookie 或登录凭据，不运行网页脚本，不向第三方标题服务发送历史；读取网页响应以提取静态标题，不保存网页正文。最多同时处理两个请求，单次最多读取 256 KiB，并设置超时和重定向限制。离线、认证失败、没有静态标题等情况下保留原卡片。局域网 HTTPS 链接可能需要系统授权，应用不扫描或发现设备；目标网站的数据处理由其运营方负责。</p>
+<h2>系统权限与主动操作</h2>
+<p>自动粘贴只在你主动取用单张卡片时回写系统剪贴板、收起面板，并尝试向原目标应用发送一次粘贴命令；需要系统授予相应输入事件权限，目标应用需支持对应格式。缺权限、目标退出或焦点变化时不自动重试。应用不读取其他应用的输入框或辅助功能界面，不开启输入监控、录屏或全磁盘访问，也不需要摄像头、麦克风或语音识别。</p>
+<p>开机启动仅在你主动开启后按系统管理机制注册；可能需要系统确认。应用没有广告、分析 SDK、远程 AI 或开发者侧的剪贴板上传接口。</p>
+<h2>本网站</h2>
+<p>本网站不使用分析 SDK、广告、第三方字体、追踪 Cookie 或用户表单。网页筛选示例只操作页面中的示例内容，不读取系统剪贴板，也不写入系统剪贴板。服务器可能保留用于运维的基本访问日志，例如请求路径、时间、IP 地址与浏览器信息。</p>
+<h2>反馈</h2>
+<p>可通过<a href="support.html">支持页</a>联系开发者，或使用 <a href="https://github.com/RichieChoo/lite-paste/issues" target="_blank" rel="noopener">GitHub Issues</a>。主动反馈时可能提供邮箱、问题描述与版本信息；请勿上传私人剪贴板、密码、密钥、含凭证的链接或其他敏感信息，尤其不要放入公开反馈。</p>
+<h2>手动备份与导入</h2><p>你可主动将所选时间范围的历史导出为 JSON，包含文本、来源、时间、收藏、顺序及图片原始数据和完整性校验。文件卡片仅备份引用，不复制源文件。备份未加密，保存在你选择的位置；若选择文件提供商或云盘目录，其同步由对应服务处理。导入在本机校验后与历史合并，重复记录保留本机版本；不会为此上传到开发者服务器。</p><section><h2>官网下载</h2><p>下载链接会跳转到 <a href="https://github.com/RichieChoo/lite-paste/releases/latest">GitHub Releases</a>。该页面和下载请求由 GitHub 处理，适用其<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">隐私声明</a>。官网服务器可能记录请求路径与网络地址等必要运维日志。</p></section></main><footer class="wrap footer"><a href="./">Lite Paste 官网</a><div><a href="shortcuts.html">快捷键指南</a><a href="terms.html">使用条款</a><a href="support.html">支持与帮助</a></div><small>© 2026 Sleep Works</small></footer></body></html>

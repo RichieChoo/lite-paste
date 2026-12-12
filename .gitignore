@@ -1,0 +1,16 @@
+.DS_Store
+.build/
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+*.log
+*.dmg
+*.p8
+*.p12
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+__pycache__/
+website/dist/

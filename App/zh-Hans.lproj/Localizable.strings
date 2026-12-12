@@ -1,0 +1,13 @@
+"Compose Excerpt" = "整理摘录";
+"Select up to 20 text or link cards with Command-click, then compose an excerpt." = "按住 ⌘ 点击选择最多 20 张文字或链接卡片，然后整理摘录。";
+"Source Cards" = "来源卡片";
+"Move Up" = "上移";
+"Move Down" = "下移";
+"Include source app names" = "标注来源应用";
+"Draft" = "草稿";
+"Discard Text Edits" = "放弃文字修改";
+"Discard manual edits to reorder the source cards or change source labels." = "放弃草稿里的手动修改后，可以重新排序或调整来源标注。";
+"Shorten the draft to 64 KB or less to copy it." = "草稿超过 64 KB，缩短后即可复制。";
+"Copied Draft" = "草稿已复制";
+"Couldn’t copy the draft. Try again." = "无法复制草稿，请重试。";
+"Copy Draft" = "复制草稿";

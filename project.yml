@@ -1,0 +1,105 @@
+name: r1
+options:
+  bundleIdPrefix: com.sleepworks
+  deploymentTarget:
+    macOS: '14.0'
+settings:
+  base:
+    SWIFT_VERSION: '6.0'
+    MARKETING_VERSION: 1.0
+    CURRENT_PROJECT_VERSION: 60
+    CODE_SIGN_STYLE: Automatic
+packages:
+  R1Core:
+    path: .
+targets:
+  r1:
+    type: application
+    platform: macOS
+    sources: [App]
+    info:
+      path: App/Info.plist
+      properties:
+        SleepWorksSharedModelGroup: group.tech.richieyu.alarm.model-assets
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        R5SingleInstanceProtocol: 1
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+    dependencies:
+      - package: R1Core
+        product: R1Core
+    settings:
+      base:
+        PRODUCT_NAME: "Lite Paste"
+        EXECUTABLE_NAME: lite-paste
+        CODE_SIGN_ENTITLEMENTS: App/SharedModels.entitlements
+        PRODUCT_BUNDLE_IDENTIFIER: com.sleepworks.r1
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Lite Paste"
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.productivity
+        INFOPLIST_KEY_NSPrincipalClass: NSApplication
+        INFOPLIST_KEY_LSUIElement: YES
+        ENABLE_APP_SANDBOX: NO
+        ENABLE_HARDENED_RUNTIME: YES
+  r1Store:
+    type: application
+    platform: macOS
+    sources:
+      - path: App
+        excludes: [DistributionLaunchCoordinator.swift, Info.plist]
+      - path: Store/PrivacyInfo.xcprivacy
+    info:
+      path: Store/Info.plist
+      properties:
+        SleepWorksSharedModelGroup: group.tech.richieyu.alarm.model-assets
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        R5SingleInstanceProtocol: 1
+        ITSAppUsesNonExemptEncryption: false
+        NSHumanReadableCopyright: "2026 Richie Choo"
+        NSLocalNetworkUsageDescription: 仅在你主动获取局域网链接标题时访问对应网页，不扫描或发现设备。
+    dependencies:
+      - package: R1Core
+        product: R1Core
+    settings:
+      base:
+        PRODUCT_NAME: "Lite Paste"
+        EXECUTABLE_NAME: lite-paste
+        MACOSX_DEPLOYMENT_TARGET: '14.0'
+        PRODUCT_BUNDLE_IDENTIFIER: tech.richieyu.lite-paste
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: 60
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) R1_APP_STORE
+        CODE_SIGN_ENTITLEMENTS: Store/Store.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Lite Paste"
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.productivity
+        INFOPLIST_KEY_NSPrincipalClass: NSApplication
+        INFOPLIST_KEY_LSUIElement: YES
+        ENABLE_APP_SANDBOX: YES
+        ENABLE_HARDENED_RUNTIME: YES
+        ENABLE_USER_SELECTED_FILES: readwrite
+  r1UITests:
+    type: bundle.ui-testing
+    platform: macOS
+    sources: [UITests]
+    dependencies:
+      - target: r1
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.sleepworks.r1.uitests
+schemes:
+  r1Store:
+    build:
+      targets:
+        r1Store: all
+  r1:
+    build:
+      targets:
+        r1: all
+    test:
+      targets: [r1UITests]
