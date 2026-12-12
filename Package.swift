@@ -2,7 +2,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "r1",
+    name: "LitePaste",
     platforms: [.macOS(.v14)],
     products: [.library(name: "R1Core", targets: ["R1Core"])],
     targets: [

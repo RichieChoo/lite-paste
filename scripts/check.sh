@@ -5,7 +5,7 @@ cd "$root"
 mkdir -p .build/logs
 swift test --scratch-path .build/r1-core -j 2 2>&1 | tee .build/logs/core-tests.log
 xcodegen generate
-xcodebuild -project r1.xcodeproj -scheme r1 -configuration Debug \
+xcodebuild -project "Lite Paste.xcodeproj" -scheme "Lite Paste" -configuration Debug \
   -destination 'platform=macOS' -derivedDataPath .build/r1-xcode \
   CODE_SIGNING_ALLOWED=NO build 2>&1 | tee .build/logs/build.log
 if [[ "${R1_PERFORMANCE_TESTS:-0}" == 1 ]]; then
@@ -20,7 +20,7 @@ if [[ "${R1_SETTINGS_TESTS:-0}" == 1 ]]; then
   python3 Verification/check-settings.py
 fi
 if [[ "${R1_UI_TESTS:-0}" == 1 ]]; then
-  xcodebuild -project r1.xcodeproj -scheme r1 -configuration Debug \
+  xcodebuild -project "Lite Paste.xcodeproj" -scheme "Lite Paste" -configuration Debug \
     -destination 'platform=macOS' -derivedDataPath .build/r1-xcode \
     -test-timeouts-enabled YES -maximum-test-execution-time-allowance 60 \
     CODE_SIGNING_ALLOWED=NO test 2>&1 | tee .build/logs/ui-tests.log

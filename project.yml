@@ -1,4 +1,4 @@
-name: r1
+name: Lite Paste
 options:
   bundleIdPrefix: com.sleepworks
   deploymentTarget:
@@ -13,7 +13,7 @@ packages:
   R1Core:
     path: .
 targets:
-  r1:
+  Lite Paste:
     type: application
     platform: macOS
     sources: [App]
@@ -43,7 +43,7 @@ targets:
         INFOPLIST_KEY_LSUIElement: YES
         ENABLE_APP_SANDBOX: NO
         ENABLE_HARDENED_RUNTIME: YES
-  r1Store:
+  LitePasteStore:
     type: application
     platform: macOS
     sources:
@@ -82,24 +82,24 @@ targets:
         ENABLE_APP_SANDBOX: YES
         ENABLE_HARDENED_RUNTIME: YES
         ENABLE_USER_SELECTED_FILES: readwrite
-  r1UITests:
+  LitePasteUITests:
     type: bundle.ui-testing
     platform: macOS
     sources: [UITests]
     dependencies:
-      - target: r1
+      - target: Lite Paste
     settings:
       base:
         GENERATE_INFOPLIST_FILE: YES
         PRODUCT_BUNDLE_IDENTIFIER: com.sleepworks.r1.uitests
 schemes:
-  r1Store:
+  LitePasteStore:
     build:
       targets:
-        r1Store: all
-  r1:
+        LitePasteStore: all
+  Lite Paste:
     build:
       targets:
-        r1: all
+        Lite Paste: all
     test:
-      targets: [r1UITests]
+      targets: [LitePasteUITests]

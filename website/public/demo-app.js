@@ -9,7 +9,7 @@ const seed=[
  {id:6,kind:'link',source:'Google Chrome',title:'设计规范',body:'https://example.com/design',favorite:false}
 ];
 const kinds=['all','text','link','image','file'],labels={all:'全部',text:'文本',link:'链接',image:'图片',file:'文件'},symbols={text:'☰',link:'↗',image:'▧',file:'▤'},icons={'文本编辑':'source-textedit.png','Google Chrome':'source-chrome.png','访达':'source-finder.png'};
-const demo=document.querySelector('#try-r1'),search=demo.querySelector('#search'),strip=demo.querySelector('#demo-cards');
+const demo=document.querySelector('#try-lite-paste'),search=demo.querySelector('#search'),strip=demo.querySelector('#demo-cards');
 let entries=structuredClone(seed),kind='all',app='all',favorites=false,query='',selection=new Set([1]),current=1,anchor=1,shown=[],menu=null,resetScroll=false;
 const $=selector=>demo.querySelector(selector);
 // Foundation localizedStandardCompare order verified for the app's fixtures.
@@ -87,7 +87,7 @@ demo.querySelectorAll('[data-menu]').forEach(b=>b.addEventListener('click',()=>s
 $('#application-search').addEventListener('input',renderApplications);$('#clear-filters').addEventListener('click',clearFilters);
 $('#demo-reset').addEventListener('click',()=>{entries=structuredClone(seed);notice('');openPanel();});
 $('#rename-save').addEventListener('click',saveRename);demo.querySelectorAll('[data-dismiss-menu]').forEach(b=>b.addEventListener('click',()=>{closeMenus();focusSearch();}));
-document.querySelector('a[href="#try-r1"]')?.addEventListener('click',focusSearch);
+document.querySelector('a[href="#try-lite-paste"]')?.addEventListener('click',focusSearch);
 strip.addEventListener('pointerdown',event=>{if(event.target===strip)focusCards();});
 demo.addEventListener('keydown',event=>{
  if(event.isComposing||event.keyCode===229||event.ctrlKey)return;
