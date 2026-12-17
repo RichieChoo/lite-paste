@@ -30,7 +30,7 @@ function render(reset=false){
   const star=document.createElement('button');star.type='button';star.textContent=e.favorite?'★':'☆';star.setAttribute('aria-label',`${e.favorite?'取消收藏':'收藏'}${e.title}`);star.setAttribute('aria-pressed',String(e.favorite));star.dataset.id=e.id;
   star.addEventListener('click',()=>{e.favorite=!e.favorite;render();const updated=container.querySelector(`[data-id="${e.id}"]`);if(updated)updated.focus({preventScroll:true});else document.querySelector('#favorites').focus();});head.append(title,star);
   const content=document.createElement('div');content.className='sample-content';
-  if(e.kind==='image'){const img=document.createElement('img');img.src='assets/icon.png?v=20261104';img.alt='Lite Paste 图标设计示例';img.width=90;img.height=90;content.append(img);}
+  if(e.kind==='image'){const img=document.createElement('img');img.src='assets/icon.png?v=stacked-pages-01';img.alt='Lite Paste 图标设计示例';img.width=90;img.height=90;content.append(img);}
   else{const strong=document.createElement('strong');strong.textContent=e.title;content.append(strong,document.createTextNode(e.body));}
   card.append(head,content);container.append(card);
  });
