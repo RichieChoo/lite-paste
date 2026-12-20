@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="星烬回廊是一个无需安装、打开浏览器即可试玩的中文动作推图原型。" />
+  <title>星烬回廊 · 中文动作推图原型</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="topbar">
+      <a class="portfolio-link" href="/">作品集</a>
+      <div class="brand"><span class="brand-mark">✦</span><div><strong>星烬回廊</strong><small>动作推图原型 · 本地试玩</small></div></div>
+      <div class="run-meta"><span class="signal-dot"></span><span id="runStatus">第 1 层 · 探索中</span><span class="divider"></span><span id="roomId">房间 A-017</span></div>
+      <div class="network"><span class="network-icon">⌁</span><span>本地同步</span><em id="ping">24 ms</em></div>
+    </section>
+
+    <section class="game-wrap">
+      <canvas id="game" width="1280" height="720" aria-label="游戏画布"></canvas>
+      <div class="vignette"></div>
+      <div id="toast" class="toast"></div>
+
+      <aside class="hud left-hud">
+        <div class="player-card">
+          <div class="portrait"><span>烬</span><i></i></div>
+          <div class="player-name"><b>烬行者</b><small>星火 · Lv. <span id="level">1</span></small></div>
+          <div class="level-ring"><span id="levelTiny">01</span></div>
+        </div>
+        <div class="bar-label"><span>生命</span><b id="hpText">100 / 100</b></div>
+        <div class="bar hp"><i id="hpBar"></i></div>
+        <div class="bar-label"><span>护盾</span><b id="shieldText">30</b></div>
+        <div class="bar shield"><i id="shieldBar"></i></div>
+        <div class="buffs"><span class="buff active" title="星核共鸣">✧</span><span class="buff" title="未解锁">◌</span><span class="buff" title="未解锁">◌</span></div>
+      </aside>
+
+      <aside class="hud right-hud">
+        <div class="room-title"><span id="roomType">回廊 · 01</span><strong id="waveText">波次 1 / 3</strong></div>
+        <div class="wave-progress"><i id="waveBar"></i></div>
+        <div class="objective"><span class="objective-icon">⌬</span><div><b id="objectiveTitle">清除回廊</b><small id="objectiveText">击破所有敌人</small></div></div>
+        <div class="minimap"><div class="mini-player"></div><div class="mini-node node-1"></div><div class="mini-node node-2"></div><div class="mini-node node-3"></div><div class="mini-line"></div></div>
+      </aside>
+
+      <div class="controls-hud">
+        <div class="skill-card dodge"><span class="key">空格</span><div class="skill-icon">◈</div><div class="cooldown"><i id="dodgeCd"></i></div><small>闪避</small></div>
+        <div class="skill-card ultimate"><span class="key">Q</span><div class="skill-icon">✦</div><div class="cooldown"><i id="ultCd"></i></div><small>星爆</small></div>
+        <div class="hint"><span>WASD</span> 移动　<span>鼠标</span> 瞄准　<span>左键</span> 自动攻击</div>
+      </div>
+
+      <div id="rewardPanel" class="modal hidden">
+        <div class="modal-inner"><span class="eyebrow">回廊已清空 · 选择共鸣</span><h2>获得一件星核</h2><p>选择你的下一段旅程</p><div id="rewardChoices" class="choices"></div></div>
+      </div>
+      <div id="deathPanel" class="modal hidden"><div class="modal-inner death"><span class="eyebrow">星火熄灭</span><h2>旅程在此中止</h2><p id="deathStats">你穿过了 1 层回廊</p><button id="restartButton">再来一局 <span>↻</span></button><small>按 Enter 立即重启</small></div></div>
+      <div id="elitePanel" class="modal hidden"><div class="modal-inner elite"><span class="eyebrow">异常信号 · 精英事件</span><h2>虚空猎手已苏醒</h2><p>风险越高，星核越纯。你要迎战吗？</p><div class="elite-actions"><button id="acceptElite">迎战精英</button><button id="skipElite" class="ghost">绕行</button></div></div></div>
+    </section>
+    <footer><span>原型 0.1</span><span>音效占位 · WebAudio 反馈已启用</span><span>房间状态：<b id="footerState">已连接</b></span></footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
