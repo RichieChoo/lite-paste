@@ -57,3 +57,9 @@ xcodebuild -project "Lite Paste.xcodeproj" -scheme "Lite Paste" -configuration D
 源码公开，**仅限个人非商用**。允许下载、原样编译和使用。未经书面许可不得修改、商用或另行分发。欢迎分享官方链接。完整条款见 [LICENSE](LICENSE)。
 
 遇到问题请先查看[使用帮助](https://richieyu.tech/lite-paste/support.html)，也可以在 [Issues](https://github.com/RichieChoo/lite-paste/issues) 提供 macOS 版本和复现步骤。反馈公开可见，请用示例内容替换真实剪贴板记录。
+
+## Starfall Corridor（星烬回廊）试玩
+
+在[作品入口](https://richieyu.tech/lite-paste/xingchen-huilang/)打开浏览器试玩，无需安装。桌面端使用 **WASD** 移动、鼠标瞄准并按住左键持续攻击，空格闪避，`Q` 释放星爆。
+
+移动端使用左侧虚拟摇杆移动，拖动右侧触控区域瞄准并持续攻击，点击右下角的闪避和星爆按钮使用技能。奖励选择和事件弹窗会保持在触控 UI 上层，可以直接点击选择。

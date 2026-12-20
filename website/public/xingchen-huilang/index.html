@@ -4,14 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="星烬回廊是一个无需安装、打开浏览器即可试玩的中文动作推图原型。" />
-  <title>星烬回廊 · 中文动作推图原型</title>
+  <title>Starfall Corridor · 星烬回廊</title>
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
   <main class="shell">
     <section class="topbar">
       <a class="portfolio-link" href="/">作品集</a>
-      <div class="brand"><span class="brand-mark">✦</span><div><strong>星烬回廊</strong><small>动作推图原型 · 本地试玩</small></div></div>
+      <div class="brand"><span class="brand-mark">✦</span><div><strong>Starfall Corridor</strong><small>星烬回廊 · 动作推图原型</small></div></div>
       <div class="run-meta"><span class="signal-dot"></span><span id="runStatus">第 1 层 · 探索中</span><span class="divider"></span><span id="roomId">房间 A-017</span></div>
       <div class="network"><span class="network-icon">⌁</span><span>本地同步</span><em id="ping">24 ms</em></div>
     </section>
@@ -45,6 +45,16 @@
         <div class="skill-card dodge"><span class="key">空格</span><div class="skill-icon">◈</div><div class="cooldown"><i id="dodgeCd"></i></div><small>闪避</small></div>
         <div class="skill-card ultimate"><span class="key">Q</span><div class="skill-icon">✦</div><div class="cooldown"><i id="ultCd"></i></div><small>星爆</small></div>
         <div class="hint"><span>WASD</span> 移动　<span>鼠标</span> 瞄准　<span>左键</span> 自动攻击</div>
+      </div>
+
+      <div class="touch-controls" aria-label="触控操作">
+        <div id="moveStick" class="virtual-stick" role="group" aria-label="虚拟摇杆移动">
+          <span class="stick-base" aria-hidden="true"></span><span id="stickKnob" class="stick-knob" aria-hidden="true"></span>
+          <small>拖动移动</small>
+        </div>
+        <div id="aimZone" class="aim-zone" role="group" aria-label="拖动瞄准并持续攻击"><span>拖动瞄准<br>持续攻击</span></div>
+        <button id="touchDodge" class="touch-skill touch-dodge" type="button" aria-label="闪避">◈<small>闪避</small></button>
+        <button id="touchUltimate" class="touch-skill touch-ultimate" type="button" aria-label="星爆">✦<small>星爆</small></button>
       </div>
 
       <div id="rewardPanel" class="modal hidden">
